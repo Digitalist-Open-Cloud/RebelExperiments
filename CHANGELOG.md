@@ -90,6 +90,7 @@ than A/B tests. It is a new plugin to Matomo and does not take over data of Simp
 
 ### Changed
 
+- Requires Matomo 6.
 - One tag runs all experiments of a website. It no longer has an experiment to choose.
 - The log has a row for each visit and experiment, not for each tracking request.
 - Tracking requests carry the experiments in the parameter `rexp`.

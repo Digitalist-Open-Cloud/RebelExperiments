@@ -15,7 +15,7 @@ of Matomo Tag Manager makes in the browser of the visitor.
 
 ## Requirements
 
-- Matomo 5
+- Matomo 6
 - PHP 8.2 or newer
 - The Tag Manager plugin, activated
 
