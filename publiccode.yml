@@ -1,0 +1,46 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Experiments"
+url: "https://github.com/Digitalist-Open-Cloud/RebelExperiments"
+platforms:
+  - web
+categories:
+  - data-analytics
+  - marketing
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Experiments on a website with Matomo Tag Manager: A/B tests, rollouts and fake doors, with results per variant."
+    longDescription: |
+      Rebel Experiments is a plugin for Matomo for testing changes on your own visitors. An
+      A/B test shows variants of a page to a share of the visitors and tells you which of them
+      does better than the original. A variant is a list of changes to the page, such as
+      another headline or a hidden banner, which a tag of Matomo Tag Manager makes in the
+      browser of the visitor.
+    features:
+      - "A/B tests with results per variant"
+      - "Rollouts of a change to a share of the visitors"
+      - "Fake doors that measure interest in something not built yet"
+      - "Variants made in the browser by a tag of Matomo Tag Manager"
+      - "A new experiment needs no new version of the container"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
