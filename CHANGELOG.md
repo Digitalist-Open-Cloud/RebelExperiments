@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 6.0.0
 
 The plugin is renamed from SimpleABTesting to RebelExperiments, as it runs more kinds of experiment
 than A/B tests. It is a new plugin to Matomo and does not take over data of SimpleABTesting.
